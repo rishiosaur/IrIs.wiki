@@ -30,3 +30,5 @@ Since this is a JavaScript API, you can style it to your specifications. In your
   </body>
 </html>
 ```
+
+Another feature is the JSON. At the end of the `while` loop, there is a `parseJSON.push()` command, which pushes a JSON object 
